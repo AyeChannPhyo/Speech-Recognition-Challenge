@@ -9,3 +9,5 @@ Character CTC + Robustness LoRA (Cascade),English,0.164,9.254,28.989
 Character CTC + Robustness LoRA (Cascade),Korean,0.164,3.118,12.084
 Conformer CTC + Robustness LoRA (Cascade),English,0.127,12.567,32.522
 Conformer CTC + Robustness LoRA (Cascade),Korean,0.127,4.074,14.403
+Hellcat,English,0.054,25.365,51.417
+Hellcat,Korean,0.054,6.068,25.612
